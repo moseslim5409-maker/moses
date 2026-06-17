@@ -1,0 +1,6 @@
+{
+  "name": "Nihongo Sensei AI",
+  "description": "An AI-powered Japanese language learning companion tailored for JLPT levels N5 through N1. Generates personalized lessons, vocabulary cards, grammar explanations, and quizzes on the fly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
